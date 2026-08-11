@@ -1,0 +1,26 @@
+{
+    "C001": {
+        "id_client": "C001",
+        "nom": "Durand",
+        "prenom": "Alice",
+        "adresse": "12 rue des Lilas",
+        "telephone": "0612345678",
+        "email": "alice.durand@example.com"
+    },
+    "C002": {
+        "id_client": "C002",
+        "nom": "Martin",
+        "prenom": "Jean",
+        "adresse": "34 avenue Victor Hugo",
+        "telephone": "0698765432",
+        "email": "jean.martin@example.com"
+    },
+    "C003": {
+        "id_client": "C003",
+        "nom": "Outbir",
+        "prenom": "Hamza",
+        "adresse": "Casa",
+        "telephone": "000000000",
+        "email": "Hamza@gmail.com"
+    }
+}

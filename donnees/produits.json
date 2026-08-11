@@ -1,0 +1,26 @@
+{
+    "P001": {
+        "reference": "P001",
+        "nom": "Stylo",
+        "prix_unitaire": 1.5,
+        "stock": 100
+    },
+    "P002": {
+        "reference": "P002",
+        "nom": "Cahier",
+        "prix_unitaire": 2.5,
+        "stock": 200
+    },
+    "P003": {
+        "reference": "P003",
+        "nom": "Cl\u00e9 USB",
+        "prix_unitaire": 15.0,
+        "stock": 50
+    },
+    "P0010": {
+        "reference": "P0010",
+        "nom": "Tenu",
+        "prix_unitaire": 70.0,
+        "stock": 2
+    }
+}
